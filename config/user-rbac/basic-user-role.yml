@@ -21,10 +21,10 @@ rules:
 # `get` permissions are created manually or when creating a new BillingEntity
 - apiGroups: ["rbac.appuio.io"]
   resources: ["billingentities"]
-  verbs: ["create", "watch", "list"]
+  verbs: ["watch", "list"]
 - apiGroups: ["billing.appuio.io"]
   resources: ["billingentities"]
-  verbs: ["create", "get", "watch", "list"]
+  verbs: ["get", "watch", "list"]
 # Invitation
 # `get` permissions are created when creating a new BillingEntity
 - apiGroups: ["rbac.appuio.io"]
